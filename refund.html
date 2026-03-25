@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TakeMyTickets</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="https://takemytickets.co.in/assets/images/logo-primary.svg" type="image/svg+xml">
+</head>
+<style>
+
+/* nav start */
+.sec1{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.section2{
+  display: flex;
+  gap: 30px;
+}
+.section2 button{
+  border-radius: 10px;
+  width:150px;
+  color:darkred;
+  font-family:serif;
+  border:none;
+  font-weight: 900;
+  font-size: 15px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+#location{
+  border-radius: 10px;
+  padding: 5px 14px;
+  margin-left: 70px;
+}
+/* nav ended */
+
+
+/* footer */
+
+.site-footer{
+  background: #0b0b0b;
+  color: white;
+  padding: 80px 60px 30px;
+  font-family: system-ui, sans-serif;
+  margin-top: 150px;
+}
+
+.footer-top{
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, 1fr);
+  gap: 60px;
+}
+
+.footer-brand img{
+  width: 100px;
+}
+
+.support-logos{
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.support-logos img{
+  width: 100px;
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.footer-col{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-col h4{
+  color: #9ca3af;
+  font-size: 14px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.footer-col a{
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+.muted{
+  color: #9ca3af;
+  margin-top: 20px;
+}
+
+.footer-bottom{
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid #222;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+.footer-col a,
+.footer-col span,
+.support-logos img {
+  cursor: pointer;
+  text-decoration: none;
+}
+/* footer ended */
+
+.om2{
+            width: 37%;
+            margin: 0 auto;   /* whole container center */
+        }
+        .om2 h2{
+            text-align: center;
+            font-size: 30px;
+            margin: 40px auto;
+        }
+
+        .om2 h3{
+           margin-top: 20px;
+        }
+        .om2 span{
+         display: block;        /* flex remove */
+         text-align: justify;      /* paragraph left align */
+         margin-top: 10px;
+         line-height: 1.1;
+         font-size: 15px;
+        }
+#overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 2000;
+}
+
+#modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  z-index: 2001;
+}
+
+#closeModal {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 10px;
+  border-radius: 20px;
+  border: none;
+  background-color: lightskyblue;
+  color: black;
+  font-size: large;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+</style>
+<body>
+
+    <section class="sec1">
+      <nav class="nav"> 
+          <img src="https://takemytickets.co.in/assets/images/logo-primary.svg" alt="">
+          <select name="" id="location">
+            <option value="hyd">Hyderabad</option>
+            <option value="Kakinada">Kakinada</option>
+            <option value="Mandapeta">Mandapeta</option>
+            <option value="Yanam">Yanam</option>
+            <option value="Amalapuram">Amalapuram</option>
+          </select>
+        </nav>
+        <div class="section2">
+          <button class="resaleBtn">Re-sale ticket</button>
+          <a href="re-sale.html"><button style="background-color: lightsalmon;">List your events</button></a>
+          <button class="resaleBtn">Login/Signup</button>
+
+
+        </div>
+    </section> <br> 
+
+    <div class="om2">
+        <h2>Refund and Cancellation Policy</h2>
+        
+        <h3>1.User-Initiated Cancellations</h3>
+        <span>1.1 Once a ticket is purchased, cancellations or refund requests initiated by the User are not permitted under any circumstances. All ticket sales are final, and Users cannot cancel their tickets or request a refund for any reason unless specified otherwise under TMT’s terms and conditions or related policies. Users are only permitted to utilize other services as provided on the Website.</span>
+
+        <h3>2. Event Cancellation by Organizers</h3>
+        <span>2.1 to 2.7  In the event that the organizers cancel the event, refunds will be only processed according to the payment method used for the original ticket purchase or as may be determined by TMT under its sole discretion.
+It is acknowledged and accepted by the User(s) that TMT shall reimburse the final amount (post deductions of any payment gateway charges, bank transaction fees, or any other applicable charges) upon the cancellation of the event by the organizers. Refunds shall only be processed in the event that the organizers cancel the event and under no other circumstances.
+Promotional and discounted tickets may be offered under unique conditions and may be strictly non-refundable and non-exchangeable. By purchasing a promotional or discounted ticket, you acknowledge and agree to these exclusive terms and may waive any right to request a refund, exchange, or modification of the ticket under any circumstances, except as mentioned by the Event Organiser. It is notified that upon utilization of the promotional or discounted ticket or the User could not utilize it due to personal circumstances, TMT shall not be obligated to reissue, replace, or refund the ticket. All such tickets are sold on an "as-is" basis by the Event Organizer and, once purchased, are fully under the control and responsibility of the User and under the terms and conditions of the Event Organizer.
+Postponement, Rescheduling, or Relocation: Should the event be postponed, rescheduled, or relocated, all purchased tickets, including any associated add-ons or upgrades (such as VIP experiences, parking passes or any other upgradations), will remain valid for the rescheduled date or venue without requiring further action on your part. Refunds in these cases shall not be processed. In the event that a rescheduled event is subsequently canceled by the Event Organizer, refunds will be administered as per the prevailing terms and conditions as outlined herein, and no claim or dispute shall be raised against TMT in relation to such cancellations.
+Users acknowledge that the purchase of tickets or additional event-related services (including, but not limited to, parking passes, VIP access, or exclusive upgrades) post happening of the event shall not be eligible for a partial refund on unused portions of their purchase of the ticket.
+TMT does not assume any responsibility for expenses incurred by ticket holders who are unable to attend due to schedule changes. The decision to grant refunds for postponed or rescheduled events lies exclusively with the Event Organizer and is subject to their policies and procedures.
+It is acknowledged and accepted by the Users that denial of entry and non- refundable situations; admission to the event and the right to refuse entry remain entirely at the discretion of the Event Organizer. The Event Organizer may deny admission or remove any attendee who does not comply with applicable rules, terms, or conduct policies, or for any reason deemed necessary. Users are strongly advised to review and comply with all Event Organizer policies prior to the event to avoid any issues that may result in ticket cancellation or denial of entry. Except in cases of formal event cancellation, refunds will not be processed under any circumstances, including denial of entry or removal from the event. A ticket represents a revocable license, and in instances of breach, cancellation, or denial, no entitlement to a refund exists.</span>
+
+<h3>3.Risk of Loss</h3>
+<span>3.1. to 3.4.  In cases where you do not receive an Order Confirmation after submitting payment information, or if you experience an error message or service interruption during the transaction process, it is solely your responsibility to confirm the status of your order via your account dashboard or by contacting our or Event Organiser’s (as may be applicable) customer support team. The onus of verifying successful order placement rests exclusively with the User, as TMT may not be aware of individual transactional issues related to specific accounts, devices, or network disruptions. TMT disclaims all liability for any monetary or consequential losses that may result from incomplete, interrupted, or erroneous transactions, whether arising from technical errors, connectivity issues, or unforeseen service disruptions. Under the circumstances described herein, a refund may not be issued. However, if you have any questions or need further assistance, please feel free to reach out to our customer support team for clarification or support.
+In the event of a pricing discrepancy, or an unintended sale—whether caused by processing, errors in the displayed pricing, unauthorized access before the scheduled on-sale date, or other transactional anomalies—TMT retains the exclusive right to cancel the ticket or order and refund the amount initially paid. This policy applies irrespective of whether the error originated from human oversight, system malfunction, or automated inaccuracies. If, by error, a refund is processed in an amount exceeding the original payment, TMT reserves the right to recover the excess by debiting the original payment method. Additionally, TMT reserves the right to dispute any unwarranted chargeback requests and recover funds in cases where the chargeback is determined to be invalid or unjustified under applicable rules and policies.
+Refunds will not be issued for issues unrelated to the event, including, but not limited to, travel, accommodation, or any third-party expenses incurred by the user in connection with attending the event. Users acknowledge that TMT is not liable for any additional costs or losses arising from circumstances outside of event cancellation, rescheduling, or relocation. Our liability is strictly limited to the refund of the original ticket price (where applicable and in accordance with these terms) and does not extend to incidental or consequential costs that may arise from your anticipation of attending the event. By purchasing a ticket, you acknowledge and accept that any such arrangements or expenses are made at your own risk, with no entitlement to compensation in the event of changes to the event schedule and as per the terms and conditions enumerated herein.
+Users acknowledge and agree that TMT will not be responsible or liable for any losses or costs incurred due to errors in pricing, early sale availability, or other issues.</span>
+
+<h3>4. Refund Process</h3>
+<span>4.1. to 4.3. Refunds, where applicable, will be processed within 7 to 10 business days after the event cancellation is officially announced and notified by the event organizers. The refund will be credited to the original payment method used for the ticket purchase.
+By proceeding with a ticket purchase, the User agrees to all the terms outlined in this Refund and Cancellation Policy along with the other policies.
+How Secure is the Information shared by you? Once a ticket order has been canceled and the refund has been issued, the decision will be final. No further claims related to the cancellation, pricing error, or refund discrepancies will be entertained. TMT retains the right to terminate or modify any order, and TMT’s determination on the matter will be conclusive and binding.</span>
+
+    </div>
+    
+
+
+    <!-- footer section -->
+ <footer class="site-footer">
+  <div class="footer-top">
+
+    <!-- LEFT BRAND -->
+    <div class="footer-brand">
+      <img src="https://takemytickets.co.in/assets/images/logo-secondary.svg" alt="">
+      <p class="muted">SUPPORTED BY</p>
+
+      <div class="support-logos">
+        <img src="https://takemytickets.co.in/assets/images/zoho.svg" alt="">
+        <img src="https://takemytickets.co.in/assets/images/mfs.png" alt="">
+        <img src="https://takemytickets.co.in/assets/images/startupindia.png" alt="">
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h4>QUICK LINKS</h4>
+      <span class="resaleBtn">Browse event</span>
+      <span class="resaleBtn">Re-sell Tickets</span>
+      <a href="re-sale.html" target="_blank">List your event</a>
+      <span class="resaleBtn">Request an Event</span>
+      <span class="resaleBtn">Scanner App</span>
+    </div>
+
+    <!-- ORGANIZE -->
+    <div class="footer-col">
+      <h4>ORGANIZE EVENTS</h4>
+      <a href="re-sale.html" target="_blank">College Fests & Culturals</a>
+      <a href="re-sale.html" target="_blank">Department Symposiums</a>
+      <a href="re-sale.html" target="_blank">Alumni Meetups</a>
+      <a href="re-sale.html" target="_blank">Local Workshops</a>
+      <a href="re-sale.html" target="_blank">Community Gatherings</a>
+      <a href="re-sale.html" target="_blank">Entertainment Live Events</a>
+      <a href="re-sale.html" target="_blank">Concerts & Stand-Up Shows</a>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h4>COMPANY</h4>
+      <a href="adver.html" target="_blank">Advertise with Us</a>
+      <a href="adver.html">For Investors</a>
+      <a href="t&c.html" target="_blank">Terms and Conditions</a>
+      <a href="pp.html" target="_blank">Privacy Policy</a>
+      <a href="refund.html" target="_blank">Refund Policy</a>
+      <a href="adver.html">Contact us</a>
+      <a>Book a Call</a>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-col">
+      <h4>FOLLOW US</h4>
+      <a href="https://www.linkedin.com/company/take-my-tickets/"><i class="bi bi-linkedin"></i> LinkedIn</a>
+      <a href="https://x.com/takemy_tickets"><i class="bi bi-twitter"></i> Twitter</a>
+      <a href="https://www.instagram.com/takemytickets.co.in/"><i class="bi bi-instagram"></i> Instagram</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Take My Tickets. All rights reserved.
+  </div>
+</footer>
+
+<!-- OVERLAY -->
+<div id="overlay"></div>
+
+<!-- MODAL -->
+<div id="modal">
+  <button id="closeModal">✕</button>
+  <h3>Login or Sign up</h3>
+  <button class="login-btn">Sign in with Google</button>
+  <p>or</p>
+  <button class="login-btn">Continue with email</button>
+</div>
+<script>
+  const resaleBtns = document.getElementsByClassName("resaleBtn");
+const modal = document.getElementById("modal");
+const overlay = document.getElementById("overlay");
+const closeModal = document.getElementById("closeModal");
+
+for (let btn of resaleBtns) {
+  btn.addEventListener("click", () => {
+    modal.style.display = "block";
+    overlay.style.display = "block";
+  });
+}
+
+closeModal.addEventListener("click", () => {
+  modal.style.display = "none";
+  overlay.style.display = "none";
+});
+
+overlay.addEventListener("click", () => {
+  modal.style.display = "none";
+  overlay.style.display = "none";
+});
+</script>
+</body>
+</html>

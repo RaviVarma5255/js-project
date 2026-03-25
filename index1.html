@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"  content="width=device-width, initial-scale=1.0">
+  <title>TakeMyTickets</title>
+  <link rel="shortcut icon" href="https://takemytickets.co.in/assets/images/logo-primary.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="index2.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="sec1">
+      <nav class="nav"> 
+          <img src="https://takemytickets.co.in/assets/images/logo-primary.svg" alt="">
+          <select name="" id="location">
+            <option value="hyd">Hyderabad</option>
+            <option value="Kakinada">Kakinada</option>
+            <option value="Mandapeta">Mandapeta</option>
+            <option value="Yanam">Yanam</option>
+            <option value="Amalapuram">Amalapuram</option>
+          </select>
+        </nav>
+        <div class="section2">
+          <button class="resaleBtn">Re-sale ticket</button>
+
+          <button style="background-color: lightsalmon;"><a href="re-sale.html"   style="text-decoration: none;"   target="_blank">List your events</a></button>
+          <button class="resaleBtn">Login/Singup</button>
+        </div>
+    </section>
+  </main>
+
+  <!-- section 2  -->
+ <div class="page">
+
+    <!-- HERO SECTION -->
+    <div class="hero" id="hero">
+        <h1 style="font-family: sans-serif;">We bring you the <br><span>hottest events</span> in town!</h1>
+    </div>
+
+    <!-- SEARCH SECTION -->
+    <div class="search-section" onclick="stopEvent(event)">
+        <div class="search-box" onclick="openSearch(event)">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search by event" id="searchInput" onkeyup="filterEvents()">
+        </div>
+
+        <!-- TRENDING -->
+         
+        <div class="trending" id="trending">
+          <h4>Trending searches </h4>
+          <!-- first event -->
+            <div class="inside">
+              <div class="date-box">
+                <span class="month">DEC</span>
+                <span class="day">18</span>
+                </div>
+                 <img src="https://res.cloudinary.com/dwzmsvp7f/image/upload/f_auto,w_1280/c_crop%2Cg_custom%2Fv1760603124%2Fswavhv1zadtsir3cuzgc.jpg" alt="" width="120px" height="80px" style="border-radius: 20px;">
+                 <p>Heritage India Tour | Dr.Satinder Sartaaj Live In Hyderabad <br> <sub>Shilpakala vedika . 07:00 PM</sub></p>
+                 <img src="https://takemytickets.co.in/assets/images/ticket-count.svg" alt="" style="margin: auto;">
+            </div> <br>  <hr>
+            
+            <div class="inside" style="margin-top: 20px;">
+              <div class="date-box">
+                <span class="month" class="mo">DEC</span>
+                <span class="day">21</span>
+              </div>
+              <img src="https://res.cloudinary.com/dwzmsvp7f/image/upload/f_auto,w_1280/c_crop%2Cg_custom%2Fv1762883728%2Fwqejxbdnqwtzc64s42zk.png" alt="" width="120px" height="80px" style="border-radius: 20px;">
+              <p>Akshay srivastava | The School Bunk <br> <sub>The comdey Theatre . 05:30 PM</sub></p>
+              <img src="https://takemytickets.co.in/assets/images/ticket-count.svg" alt="" style="margin: auto;">
+            </div> <hr>
+
+            <div class="inside" style="margin-top: 20px;">
+              <div class="date-box1">
+                <span class="month1">DEC</span>
+                <spanw class="day1">31</span>
+              </div>
+              <img src="https://tmtaksprodstorageacc.blob.core.windows.net/images-event/6941310f08b8bd2acc3f69c6_eventCropImage" alt="" width="120px" height="80px" style="border-radius: 20px;">
+              <p>Golden Night 2026 (New Year Party) <br> <sub>Golden Amoon Premium Resort & Spa . 06:00 PM</sub></p>
+            </div> <hr>
+
+            <div class="inside" style="margin-top: 20px;">
+              <div class="date-box1">
+                <span class="month1">DEC</span>
+                <span class="day1">31</span>
+              </div>
+              <img src="https://tmtaksprodstorageacc.blob.core.windows.net/images-event/694007ca08b8bd2acc3f5bfa_eventCropImage" alt="" width="120px" height="80px" style="border-radius: 20px;">
+              <p>TROPICAL NYE 2026 <br> <sub>Kings Club . 07:00 PM</sub></p>
+            </div> <hr>
+
+
+            <div class="inside" style="margin-top: 20px;">
+              <div class="date-box1">
+                <span class="month1">JUN</span>
+                <span class="day1">5</span>
+              </div>
+              <img src="https://tmtaksprodstorageacc.blob.core.windows.net/images-event/1760670756740kcrvf5lx79q_eventCropImage" alt="" width="120px" height="80px" style="border-radius: 20px;">
+              <p>The Mist Festival <br> <sub>Phi Ro Sha Resort . 05:00 PM</sub></p>
+            </div>
+
+         </div>
+    </div>
+</div>
+<div class="below-content">
+  
+<!-- middle  sectionn start -->
+<div class="middle" >
+  <p style="background-color:lightslategray; width: 240px; padding: 4px; border-radius: 40px;"><i class="bi bi-stars" ></i> &nbsp;<b style="color: white; font-family: cursive;">NEW</b>  Event ticketing platform</p>
+  <span style="font-size: 50px; font-family:fantasy; color: white;">
+    Create Events and Sell <br> Tickets <i style="color: yellow; ">Free</i> for the <i style="color: yellow; ">First</i> <br> <i style="color: yellow; ">Organizers</i>
+  </span> <br> <br>
+  <p style="color: lightslategray; font-size: large;">Simple setup.Fast payouts.No hidden charges.</p> <br> 
+  <div class="middlebutton">
+  <button style="background-color:#f25c5c; color: white; cursor: pointer;">Book a call</button>
+  <button style="cursor: pointer;">List your event</button>
+  </div>
+
+  <div class="middleimage">
+    <img src="https://takemytickets.co.in/assets/images/promo_banner_desktop.png" alt="">
+  </div>
+
+</div> <br> <br>
+<!-- middle section ended -->
+
+<!-- events around u -->
+<div class="sec2">
+  <h1>Popular events around you</h1>
+  <button style="border-radius: 29px; background-color:  #f25c5c; color: white; font-family:cursive; padding: 10px 20px; border: none; font-size: large; cursor: pointer;">View  More  Events</button>
+</div>
+
+
+<section class="boom">
+<div class="pop">
+  <i class="bi bi-ticket-perforated ticket"> &#8377;  1600 onwords</i>
+  <img src="https://tmtaksprodstorageacc.blob.core.windows.net/images-event/1760670756740kcrvf5lx79q_eventCropImage" alt="" height="200px" width="300px">
+  <span class="month1-1">JUN </span> <br>
+  <span class="date1-1">5</span>
+  <h2 style="margin-top: -10px;">The Mist Festival</h2>
+  <i class="bi bi-clock" style="color: lightslategray; font-size: 15px;"></i><span class="clock"> Jun5,5:00 PM</span><br><br>
+  <i class="bi bi-geo-alt" style="color: lightslategray; font-size: 15px;"></i><span class="clock"> Phi Ro Sha Resort</span>
+</div>
+
+<div class="pop">
+  <i class="bi bi-ticket-perforated ticket"> &#8377;  3299 onwords</i>
+  <img src="https://tmtaksprodstorageacc.blob.core.windows.net/images-event/694007ca08b8bd2acc3f5bfa_eventCropImage" alt="" height="200px" width="300px">
+  <span class="month1-1">DEC</span> <br>
+  <span class="date1-1">31</span>
+  <h2 style="margin-top: -10px;">TROPICAL NYE2</h2>
+  <i class="bi bi-clock" style="color: lightslategray; font-size: 15px;"></i><span class="clock"> Dec31,7:00 PM</span><br><br>
+  <i class="bi bi-geo-alt" style="color: lightslategray; font-size: 15px;"></i><span class="clock">Kings Club</span>
+</div>
+
+<div class="pop">
+  <i class="bi bi-ticket-perforated ticket"> &#8377;  1600 onwords</i>
+  <img src="https://tmtaksprodstorageacc.blob.core.windows.net/images-event/6941310f08b8bd2acc3f69c6_eventCropImage" alt="" height="200px" width="300px">
+  <span class="month1-1">JUN </span> <br>
+  <span class="date1-1">5</span>
+  <h2 style="margin-top: -10px;">The Mist Festival</h2>
+  <i class="bi bi-clock" style="color: lightslategray; font-size: 15px;"></i><span class="clock"> Dec31,6:00 PM</span><br><br>
+  <i class="bi bi-geo-alt" style="color: lightslategray; font-size: 15px;"></i><span class="clock"> Phi Ro Sha Resort</span>
+</div>
+</section> <br> <br> <br>
+
+<!--sec 3 start  -->
+<section class="sec3">
+  <div class="section3">
+    <h2 style="margin-left: 50px;">Verified Resale tickets! 🔥</h2>
+    <button style="border-radius: 29px; background-color:  #f25c5c; color: white; font-family:cursive; padding: 10px 20px; border: none; font-size: large; cursor: pointer;">View more resale events</button>
+  </div> <br> <br>
+
+  <div class="section3-1">
+    <img src="https://takemytickets.co.in/assets/images/notrendingevents.svg" alt="" > <br>
+    <button  style="border-radius: 29px; background-color:  #f25c5c; color: white; font-family:cursive; padding: 10px 20px; border: none; font-size: large; cursor: pointer;">Request an event for resale</button>
+  </div> <br>
+
+  <div class="section3-2">
+    <i class="bi bi-ticket icon" style="font-style: normal; margin-left: 210px;"></i> <h2>Got extra tickets to an event? <br></h2> 
+    <button class="resaleBtn">Sale tickets now</button>
+  </div>
+</section>
+<!-- section3 ended -->
+
+
+<!--sec4 -->
+<section class="sec4">
+  <div class="sec4-0">
+    <h2>Echoes of excitement: Our <br> <span style="color: #f25c5c;"> &nbsp; &nbsp; fans spread the word</span></h2>
+  </div> <br> <br>
+
+<div class="lulu4">
+  <div>
+    <img src="https://takemytickets.co.in/assets/images/testimonials/@i_sreenivas.jpeg" alt=""> 
+    <p class="uname">Jojjabijjan Sreenivas || <br> ஸ்ரீநிவாஸ்</p> <sub>@krish_hero</sub> 
+    <p>Wouldve sent the link of <br> TakeMyTickets to atleast 100 people <br> this week</p>
+    <p>Go get the last minute resale tickets <br> for the ARR concert at</p>
+    <p style="color: blue;">takemytickets.co.in/chennai/marakk…</p>
+
+  </div>
+
+  <div>
+    <img src="https://takemytickets.co.in/assets/images/testimonials/@thaumaturgist77.jpeg" alt="">
+    <p class="uname">MJ</p>
+    <sub>@chandu_alone_boy</sub>
+    <p>Makkale this site works like a charm. <br> Just got two tickets <span style="color: blue;">@arrrahman</span></p>
+    <p >concert. <span style="color: blue;">@takemy_tickets </span>🫡</p>
+
+  </div>
+
+  <div>
+    <img src="https://takemytickets.co.in/assets/images/testimonials/@arunsreenath.jpeg" alt="">
+    <p class="uname">arun | spacewar</p>
+    <sub>sai_living_lengend</sub>
+    <p><span style="color: blue;">@takemy_tickets</span> Randomly got know <br>about this site from here.</p>
+
+    <p>Got connected with genuine people <br> and smoothly sold my tickets. 🔥</p>
+
+  </div>
+
+  <div>
+    <img src="https://takemytickets.co.in/assets/images/testimonials/@beef_parotttaa.jpeg" alt="">
+    <p class="uname">cranberrygin // new job era</p>
+    <sub>@sai2_avika</sub>
+    <p><span style="color: blue;">takemytickets.co.in is a life saver </span> <br>😭😭❤️❤️</p>
+    <p>Just bought ARR concert tickets. <br> Hassle free, transparent process. ❤️</p>
+
+  </div>
+
+  <div>
+    <img src="https://takemytickets.co.in/assets/images/testimonials/@sd_ganesh.jpeg" alt="">
+    <p class="uname">Kick</p>
+    <sub>@cs_chandra</sub>
+    <p><span style="color: blue;">@takemy_tickets</span> Thank you very much. <br> I got my tags and I brought it by <br> actual selling price. The person who <br> sold the tickets to me is very genuine.</p>
+
+  </div>
+
+  <div>
+    <img src="https://takemytickets.co.in/assets/images/testimonials/@jasscrazy_15.jpeg" alt="">
+    <p class="uname">Blueberry_Breezer</p>
+    <sub>@sai_free_fire</sub>
+    <p>You can also list it on takemytickets <br> website</p>
+
+  </div>
+</div>
+</section>
+<!-- sec4 closed -->
+
+<!-- sec 5 footer start -->
+
+<section class="sec5">
+  <div class="sec5-1">
+    <img src="https://takemytickets.co.in/assets/images/badge2.svg" alt="">
+    <p id="p">List your event</p>
+    <p id="p-1">Lowest fees and tailored features for your events. Partner with us <br>and get your events listed on TakeMyTickets.</p>
+    <button><a href="re-sale.html" target="_blank" style="text-decoration: none; color: white;">List your event</a></button>
+  </div>
+
+  <!-- footer section -->
+ <footer class="site-footer">
+  <div class="footer-top">
+
+    <!-- LEFT BRAND -->
+    <div class="footer-brand">
+      <img src="https://takemytickets.co.in/assets/images/logo-secondary.svg" alt="">
+      <p class="muted">SUPPORTED BY</p>
+
+      <div class="support-logos">
+        <img src="https://takemytickets.co.in/assets/images/zoho.svg" alt="">
+        <img src="https://takemytickets.co.in/assets/images/mfs.png" alt="">
+        <img src="https://takemytickets.co.in/assets/images/startupindia.png" alt="">
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h4>QUICK LINKS</h4>
+      <span class="resaleBtn">Browse event</span>
+      <span class="resaleBtn">Re-sell Tickets</span>
+      <a href="re-sale.html" target="_blank">List your event</a>
+      <span class="resaleBtn">Request an Event</span>
+      <span class="resaleBtn">Scanner App</span>
+    </div>
+
+    <!-- ORGANIZE -->
+    <div class="footer-col">
+      <h4>ORGANIZE EVENTS</h4>
+      <a href="re-sale.html" target="_blank">College Fests & Culturals</a>
+      <a href="re-sale.html" target="_blank">Department Symposiums</a>
+      <a href="re-sale.html" target="_blank">Alumni Meetups</a>
+      <a href="re-sale.html" target="_blank">Local Workshops</a>
+      <a href="re-sale.html" target="_blank">Community Gatherings</a>
+      <a href="re-sale.html" target="_blank">Entertainment Live Events</a>
+      <a href="re-sale.html" target="_blank">Concerts & Stand-Up Shows</a>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h4>COMPANY</h4>
+      <a href="adver.html" target="_blank">Advertise with Us</a>
+      <a href="adver.html">For Investors</a>
+      <a href="t&c.html" target="_blank">Terms and Conditions</a>
+      <a href="pp.html" target="_blank">Privacy Policy</a>
+      <a href="refund.html" target="_blank">Refund Policy</a>
+      <a href="adver.html">Contact us</a>
+      <span class="resaleBtn">Book a Call</span>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-col">
+      <h4>FOLLOW US</h4>
+      <a href="https://www.linkedin.com/company/take-my-tickets/"><i class="bi bi-linkedin"></i> LinkedIn</a>
+      <a href="https://x.com/takemy_tickets"><i class="bi bi-twitter"></i> Twitter</a>
+      <a href="https://www.instagram.com/takemytickets.co.in/"><i class="bi bi-instagram"></i> Instagram</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Take My Tickets. All rights reserved.
+  </div>
+</footer>
+
+</div>
+<!-- OVERLAY -->
+<div id="overlay"></div>
+
+<!-- MODAL -->
+<div id="modal">
+  <button id="closeModal">✕</button>
+  <h3>Login or Sign up</h3>
+  <button class="login-btn">Sign in with Google</button>
+  <p>or</p>
+  <button class="login-btn">Continue with email</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TakeMyTickets</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="https://takemytickets.co.in/assets/images/logo-primary.svg" type="image/svg+xml">    
+    <style>
+    .sec1{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.section2{
+  display: flex;
+  gap: 30px;
+}
+.section2 button{
+  border-radius: 10px;
+  width:150px;
+  color:darkred;
+  font-family:serif;
+  border:none;
+  font-weight: 900;
+  font-size: 15px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+#location{
+  border-radius: 10px;
+  padding: 5px 14px;
+  margin-left: 70px;
+}
+         .om{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 150px;
+        }
+        .om button{
+            padding: 20px;
+            border-radius: 20px;
+            border: none;
+            color:darkorange;
+            font-size: 20px;
+            font-family: serif;
+            background-color: lightgoldenrodyellow;
+        }
+        .om2{
+            width: 37%;
+            margin: 0 auto;   /* whole container center */
+        }
+        .om2 h2{
+            text-align: center;
+            font-size: 30px;
+            margin: 40px auto;
+        }
+        .sce11{
+            /* align-items: center; */
+            /* margin: auto; */
+            border: 1px solid yellow;
+        }
+        .om2 h3{
+           margin-top: 20px;
+        }
+        .om2 span{
+         display: block;        /* flex remove */
+         text-align: justify;      /* paragraph left align */
+         margin-top: 10px;
+         line-height: 1.1;
+         font-size: 15px;
+        }
+
+        /* footer */
+
+.site-footer{
+  background: #0b0b0b;
+  color: white;
+  padding: 80px 60px 30px;
+  font-family: system-ui, sans-serif;
+  margin-top: 150px;
+}
+
+.footer-top{
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, 1fr);
+  gap: 60px;
+}
+
+.footer-brand img{
+  width: 100px;
+}
+
+.support-logos{
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.support-logos img{
+  width: 100px;
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.footer-col{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-col h4{
+  color: #9ca3af;
+  font-size: 14px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.footer-col a{
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+.muted{
+  color: #9ca3af;
+  margin-top: 20px;
+}
+
+.footer-bottom{
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid #222;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+.footer-col a,
+.footer-col span,
+.support-logos img {
+  cursor: pointer;
+  text-decoration: none;
+}
+#overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 2000;
+}
+
+#modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  z-index: 2001;
+}
+
+#closeModal {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 10px;
+  border-radius: 20px;
+  border: none;
+  background-color: lightskyblue;
+  color: black;
+  font-size: large;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+</style>
+
+</head>
+<body>
+    <script>
+        function fun1(ele){
+            ele.style.cursor="pointer";
+            ele.style.border="1px solid black"
+        }
+
+
+      document.title = "TakeMyTickets";
+
+    </script>
+    <section class="sec1">
+      <nav class="nav"> 
+          <img src="https://takemytickets.co.in/assets/images/logo-primary.svg" alt="">
+          <select name="" id="location">
+            <option value="hyd">Hyderabad</option>
+            <option value="Kakinada">Kakinada</option>
+            <option value="Mandapeta">Mandapeta</option>
+            <option value="Yanam">Yanam</option>
+            <option value="Amalapuram">Amalapuram</option>
+          </select>
+        </nav>
+        <div class="section2">
+          <button class="resaleBtn">Re-sale ticket</button>
+          <a href="re-sale.html"><button style="background-color: lightsalmon;">List your events</button></a>
+          <button class="resaleBtn">Login/Signup</button>
+        </div>
+    </section> <br> 
+
+
+    <!-- middle content huhu -->
+    <div class="om">
+        <button onclick="fun1(this)">Primary Ticketing</button>
+        <button onclick="fun1(this)">Free Resale</button>
+    </div>
+
+    <div class="om2">
+        <h2>Terms And Conditions</h2>
+        <h3>1.Overview</h3>
+        <span><b>1.1</b>The following Terms of Use (referred to as the "Terms") outline the conditions governing your access to and use of the DANKBARKEIT ENTERTAINMENT LLP’s website: https://takemytickets.co.in/, along with any related sub-domains, websites, social media properties, digital or physical assets, applications, and platforms (collectively referred to as the "Website", or "Platform"). These services are operated by DANKBARKEIT ENTERTAINMENT LLP and/or its subsidiaries, successors, affiliates, or permitted assignees (referred to as the "LLP", "Us," "We," “Our", “TMT”) bearing LLPIN; ACA 5919. These Terms constitute an electronic agreement that establishes the legally binding terms governing your use of TMT, whether you are a registered Member or simply a visitor to our Website (each referred to as a "Member", “User” or "You"). We offer this Website, including all information, tools, and services available from this Website to You, conditioned upon your acceptance of all terms, conditions, policies, and notices stated herein. If you do not agree to all the terms and conditions of these Terms of Service or unable to be legally bound by these Terms of Service, then you may not access the Website or use any services or otherwise click to accept these Terms of Service, if and when prompted on the Website.</span>
+        <span><b>1.2.</b> visiting our Website and/or purchasing any product listed on the Website, through the Website, you engage in our services provided via the Website (“Service”) and agree to be bound by the following terms and conditions (“Terms of Service” or “Terms”), including those additional terms and conditions and policies referenced herein. You are required to read these Terms of Service and access and read all further posted information, if any, referred to in these Terms of Service, as such information contains further terms and conditions that apply to you as a user of the Website. Such linked information including but not limited to our privacy policy (“Privacy Policy”) is hereby incorporated by reference into these Terms of Service.</span>
+        <span><b>1.3.</b>We retain the right to periodically revise these Terms, and any such revisions or updated versions will be accessible through a link on the Services. If changes are made that appear to diminish your rights or increase your responsibilities, we will provide prior notification upon the Website and it is crucial for the Users to promptly monitor the Terms and Conditions before and after the changes become effective. It is essential to understand that these alterations will not apply to any claims filed before the effective date of the revised Terms that incorporate these changes. We strongly advise that you regularly revisit this page to stay informed about the most recent updates to our Terms.</span>
+        <span><b>1.4.</b>Your continued use of the Website following the implementation of any revisions shall constitute your clear and unequivocal acceptance of the updated Terms. By using the Website or Services after such modifications, you explicitly consent to and agree with the revised Terms. In the event that any changes to the Terms significantly impact your rights related to the use of the Services, you retain the option to either terminate your use of the Services or deactivate your Account. Furthermore, without prejudice to any of your rights, we reserve the right to refuse service to any individual or entity, for any reason, at any time.</span>
+        <span><b>1.5.</b>We grant you a personal, revocable, non-exclusive, non-transferable, limited privilege to access and use the Website. A breach or violation of any of the Terms will result in an immediate termination of your access to and use of the Website and the Service.</span>
+
+        <h3>2.Eligibility</h3>
+        <span><b>2.1.</b>By accessing or using this Website, you affirm that you are at least 18 years of age or the age of majority as per the laws of your jurisdiction. To gain access to and employ our Services, you must meet the minimum age requirement of 18 years or the legal age mandated within your jurisdiction, should it be higher. Additionally, you must not be barred by the Indian Contract Act-1872, Indian Majority Act-1875, or any other pertinent statutes which declares you as person of age of majority from utilising our Services. Our Services are exclusively intended for personal, non-commercial purposes unless a distinct commercial agreement has been established by us. It is imperative to acknowledge that you are prohibited from availing our services if your account(s) have been terminated by us or if you have been lawfully or by our own terms, banned from utilising them. Individuals under 18 can only access our Services under parental or legal guardian supervision. It is essential to understand that minors or children cannot independently register on the platform. If a minor or child uses TMT, it is assumed that their parent or guardian has granted permission for their access by agreeing to the Website's terms, and that the usage is supervised by the parent or guardian. By agreeing to these terms, you warrant and represent that you meet the eligibility requirements mentioned herein. TMT reserves the right to terminate your access or use of the services provided herein if it is discovered that you do not meet the specified eligibility criteria. If you represent an entity, organisation, or any other legal person, you confirm and represent that you have the necessary power and authority to bind such entity, organisation, or legal person to these Terms of Service.</span>
+        
+        <h3>3.Opening an Account</h3>
+        <span><b>3.1.</b>The Website allows only limited and restricted access to the Service for unregistered users.</span>
+        <span><b>3.2.</b>As part of the sign-up process, you will have to create an account on the Website (“User Account”), which can be done either by signing up, through your personal information or through such other means as may be indicated by us from time to time. In case of login through a personal email address, you will be required to provide an email address and a password. While signing-up with us, you shall not (a) create an Account for anyone other than yourself, unless such person’s prior permission has been obtained; or (b) create an Account that is the name of another person with the intent to impersonate that person. users must complete the registration process on the Website. Registration is a one-time process and is free of any hidden charge. Users can register by creating an account on the Website, where they will be required to provide relevant personal information like Name, Email – ID, Date of Birth, Address, and phone number among other details.</span>
+        <span><b>3.3.</b>It is the user’s sole responsibility to maintain the confidentiality of the login credentials for their account, and the users agree not to share them with any third parties. You further agree to notify TMT immediately of any unauthorised use of your account or password, or any other breach of security. You may be held liable for losses incurred by TMT or any other user of or visitor to the Website due to someone else using your ID, password, or account as a result of your failing to keep your account information secure and confidential. You may not use anyone else’s ID, password, or account at any time without the express permission and consent of the holder of that ID, password, or account. TMT cannot and will not be liable for any loss or damage arising from your failure to comply with these obligations. We reserve the right to take any and all action, as we deem necessary or reasonable, regarding the security of the Website and the Account. We cannot and will not be liable for any loss or damage arising from your failure to comply with these Terms.</span>
+
+        <h3>4.General Undertakings</h3>
+        <span><b>4.1.</b>Any User using the Services undertakes and agrees not to:</span>
+        <span><b>4.1.1.</b>Utilise TMT or its Services for any illicit purposes or in any manner that breaches laws, encompassing privacy, intellectual property, anti-spam, tax regulations, or any other relevant and applicable rules, notifications, statutes;</span>
+        <span><b>4.1.2</b>Introduce viruses, worms, Trojan horses, or any other malicious code to the Website, or through any of its uses of the Services;</span>
+        <span><b>4.1.3.</b>Provide inaccurate information during registration or post false, misleading, defamatory, or libellous content, including personal data;</span>
+        <span><b>4.1.4</b>Use the Services for any purpose that is unlawful, injurious, menacing, abusive, harassing, defamatory, vulgar, offensive, indecent, pornographic, related to sexual conduct or nudity, suggestive, lewd, lascivious, or otherwise objectionable;</span>
+        <span><b>4.1.5.</b>Use the Services in a manner that violates any copyright, intellectual property, trademark, or trade secret;</span>
+        <span><b>4.1.6.</b>Attempt to circumvent or manipulate our fee structure, billing process, or payments owed to Us.</span>
+        <span><b>4.1.7.</b>Publish unsolicited advertisements or promote products related/unrelated to the Services in any manner without taking Our prior written;</span>
+        <span><b>4.1.8.</b>Interfere with or manipulate the feedback or rating system of Our Website;</span>
+        <span><b>4.1.9.</b>Modify, adapt, licence, sublicense, or translate the Service for personal or commercial use;</span>
+        <span><b>4.1.10.</b>Collect information about Users, including email addresses, without their and Our prior written consent;</span>
+        <span><b>4.1.11.</b>You agree not to reproduce, duplicate, copy, sell, resell, or exploit any portion of the Service, the use of the Service, access to the Service, or any contact on the Website through which the Service is provided, without our express prior written consent.</span>
+
+        <h3>5.Authenticity of information</h3>
+        <span><b>5.1.</b>Our Service is provided "as is" without any warranties or guarantees, express or implied. Use of our Service is at your own risk. We will not be liable for any damages arising from the use or misuse of our product, including but not limited to direct, indirect, incidental, punitive, and consequential damages.</span>
+        <span><b>5.2</b>We do not warrant the accuracy, currency, suitability, reliability, or quality of the information or services provided on or linked through our platform, including translations, transcriptions, or any other general information captions. This information should not be relied upon or used as the sole basis for making decisions without consulting primary, more accurate, complete, or timely sources of information. Any reliance on the material provided on this website is at your own risk.</span>
+        <span><b>5.3</b>We explicitly disclaim any responsibility for any unintended, objectionable, inaccurate, misleading, or unlawful content or services made available to users.</span>
+        <span><b>5.4</b>The services may feature, contain, or link to sponsored third-party services or advertisements. The nature, type, scope, and targeting of these advertisements are subject to change.</span>
+
+        <h3>6.REPRESENTATIONS & WARRANTIES</h3>
+        <span><b>6.1 to 6.6.13.</b>You agree to use the services exclusively for lawful purposes and in accordance with these Terms and all applicable laws, regulations, and other legal obligations, including any contractual obligations towards us and third parties. By using Our Services, you confirm that you have carefully reviewed, understood, and agreed to comply with our Terms and Conditions, Privacy Policy along with the other Terms available on the Website, which are an integral part of these Terms. You acknowledge that your use of the Services must not infringe upon any applicable laws or third-party rights. You understand that you bear responsibility and potential liability if your use of the Services violates any laws or third-party rights. We permit users to share their experiences regarding individuals, entities, or groups within the context of the Services.
+You acknowledge and warrant that you are the true and lawful owner of the tickets or have full legal authority to purchase the tickets on your behalf.
+You acknowledge and warrant that any tickets you purchase through our platform will be listed strictly as per the terms enumerated herein and for any other additional terms and conditions associated with the purchase.
+You represent and warrant that you are required to utilize this website exclusively for conducting these transactions. Any attempt to exchange or transfer tickets through unauthorized channels or methods, outside the scope of this website, is strictly prohibited and may be deemed unlawful or in violation of the original purchase terms.
+You agree not to:
+Impersonate another person, or use their email address or phone number, or misrepresent in any manner. Create accounts under false or fraudulent pretenses; create or use an account for anyone other than yourself.
+Violate these Terms, the terms of your agreements with us, explicit restrictions set forth in our Community Guidelines, or any applicable law, rule, or regulation. Disclose information in violation of any legally enforceable confidentiality, non-disclosure, or other contractual restrictions or rights of any third party, including any current or former employers or potential employers.
+Violate upon the privacy, copyright, patent, trademark, trade secret, or other intellectual property or proprietary rights of any third party. Submit anything pornographic or sexually explicit in nature, or engage in the exploitation of persons in a sexual or violent manner. Solicit or submit minors’ personal data.
+Except as expressly approved by us or as otherwise approved in these Terms, and subject to applicable laws, use the services for commercial activities and/or promotions such as contests, sweepstakes, barter, pyramid schemes, advertising, affiliate links, and other forms of solicitation;
+Imply an endorsement, sponsorship, or partnership of any kind without our express written permission.
+Will not engage in any conduct that could mislead, deceive, or defraud other users of the Website.
+Send messages in violation of the Information Technology Act-2000 and Digital Personal Data Protection Act 2023 or any other applicable law and policies.
+Introduce software or automated agents to the services, or access the services so as to produce multiple accounts, generate automated messages, or to scrape, strip, or mine data from the services without our express written permission. "Frame" or "mirror" or otherwise incorporate part of the services into any website, or "deep-link" to any portion of the services without our express written permission (except in instances where we make such functionality available via an API or formal embedding feature).
+Interfere with, disrupt, modify, reverse engineer, publish, republish, display publicly, encode, decode, translate, transmit, distribute, or decompile any data or functionality of the Website or server. Interfere with, disrupt, or create an undue burden on the services or the networks or services connected to the services.
+Introduce any viruses, trojan horses, worms, time bombs, cancelbots, corrupted files, or similar software to the services; or attempt to circumvent any security feature of the Website or server.
+Further We may, at our sole discretion:
+Stop (permanently or temporarily) providing the services or any features within the services to you or to users generally;
+Create limits on use and storage at our sole discretion at any time;
+In addition to other prohibitions as set forth in the Terms of Service, you agree, undertake and covenant that, during the use of the Website, you shall not host, display, upload, modify, publish, transmit, store, update or share any information that: belongs to another person or entity and to which you do not have any right, except as expressly provided in these Terms of Service; is grossly harmful, harassing, blasphemous, defamatory, obscene, pornographic, paedophilic, libellous, invasive of another person’s privacy, insulting or harassing on the basis of gender, hateful or racially or ethnically objectionable, relating or encouraging money laundering or gambling, or otherwise inconsistent or contrary to the applicable laws in force in any manner whatsoever; is misleading in any way; is harmful to minors;
+involves the transmission of “junk mail”, “chain letters”, or unsolicited mass mailing or “spamming”; infringes upon or violates any third party’s rights including, but not limited to, any patent, trademark, copyright or other proprietary rights or intellectual property rights, rights of privacy (including without limitation unauthorised disclosure of a person’s name, email address, physical address or phone number);
+provides instructional information about illegal activities such as violating someone’s privacy, or providing or creating computer viruses; tries to gain unauthorised access or exceeds the scope of authorised access to the Website or to profiles, communities, account information, bulletins, or other areas of the Website or solicits passwords or personally identifying information for commercial or unlawful purposes from other users of the Website; engages in commercial activities other than provided within our Services without our prior written consent such as engages in contests, sweepstakes, barter, advertising etc; interferes with another person’s use of the Website; impersonates another person;
+threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign States, or public order, or causes incitement to the commission of any cognizable offence or prevents investigation of any offence or is insulting any foreign States; refers to any website or URL that, in our sole discretion, contains material that is inappropriate for the Website or any other website, contains content that would be prohibited or violates the letter or spirit of these Terms of Service;
+Deceives or misleads the addressee/ users about the origin of the messages or knowingly and intentionally communicates any information which is patently false or misleading or grossly offensive or menacing in nature but may reasonably be perceived as a fact;
+is patently false and untrue, and is written or published in any form, with the intent to mislead or harass a person, entity or agency for financial gain or to cause any injury to any person; contains software viruses or any other computer codes, files or programs designed to interrupt, destroy or limit the functionality of any computer resource; or contains any trojan horses, worms or other computer programming routines that may damage, detrimentally interfere with, diminish value of, covertly intercept or steal any system, data or personal information; and violates any applicable law for the time being in force.
+You acknowledge and accept full responsibility for any consequences resulting from your use of the Website. You expressly agree that under no circumstances shall we be liable to you for any liabilities or damages arising out of or related to your use of the Website.
+You agree and acknowledge that you shall not engage in any fraudulent, malicious, illegal, or unauthorised activities on the Website. You commit to complying with all applicable laws and regulations that govern your use of the Website. Additionally, you expressly agree and acknowledge that the services provided on the Website are intended for personal use only and well restricted perimeters and not for commercial purposes.
+You agree not to use our products for any illegal or unauthorised purposes, and you must comply with all laws in your jurisdiction, including copyright laws, while using the Service.
+We reserve the right, at our sole discretion and without obligation, to monitor your access to or use of the Website to ensure compliance with these Terms of Service and applicable laws.
+We reserve the right to terminate your use of the Service or any related website for any of the prohibited uses.</span>
+
+<h3>7.Products and Services</h3>
+<span><b>7.1 to 7.7</b>The platform is designed solely to facilitate the purchase of tickets directly from Event Organisers (“Services”). The Services provided are strictly limited to enabling users to browse, select, and purchase tickets in accordance with these Terms and applicable legal and regulatory frameworks. <br>
+Users must ensure that they align with any restrictions or conditions imposed by the Event Organisers, including but not limited to usage rights, transferability, event attendance policies, and refund eligibility associated with the purchase of the tickets. Any attempt to conduct transactions outside the permitted scope will constitute a breach of these Terms. <br>
+We are committed to maintaining the integrity of ticket pricing on our platform by ensuring that tickets are exchanged strictly as per the policies enumerated herein. By enforcing the pricing standard, we aim to protect buyers from the inflated prices and speculative practices that are often prevalent in secondary ticket markets. <br>
+TMT reserves the right, at its sole discretion, to remove any event, promotion, listing, or offer from the Website that it deems inappropriate, misleading, or otherwise unsuitable for its audience. This right includes the ability to disable ticket purchases, withdraw listings, or delete promotional materials associated with the listed tickets or event. In cases where an event or listing is removed or restricted from visibility on TMT’s platform, TMT has no obligation to refund or compensate the Users for any fees, advertising costs, expenses, or potential revenue losses associated with the removed listing or event. Users agree that content eligibility remains under the absolute discretion of TMT. <br>
+The removal of a listing from the Website following the purchase of tickets does not invalidate or impact the validity of the transaction, except in circumstances where the event itself has been officially canceled. In such cases, TMT will adhere to its refund or cancellation policies as applicable. <br>
+Users acknowledge and agree that the removal of a listing post-purchase is a measure to ensure compliance with platform policies and does not affect the enforceability of their ticket purchase unless explicitly notified otherwise. TMT will not be liable for any misunderstanding, inconvenience, or perceived loss resulting from the removal of listings, provided the purchased tickets remain valid for the intended event. <br>
+In conclusion, these Terms and Conditions reflect our unwavering commitment to the principles. These principles are integral to the operation of our platform and are designed to create a secure, fair, and transparent environment for all users. By adhering to these standards, we strive to protect the rights and interests of both buyers and Event Organisers, ensuring that all transactions are conducted with the highest level of integrity and in accordance with applicable laws and regulations.</span>
+
+<h3>8.Intellectual property rights</h3>
+<span><b>8.1 to 8.8</b>You acknowledge and agree that we and/or our licensors own all rights to the intellectual property and material contained in our Website, and all such rights are reserved except for any third-party intellectual property that we may use in any content on the Website. You are granted a limited licence only, subject to the restrictions provided in these terms, for purposes of availing the Services provided by us via Website. You hereby acknowledge that the IP constitutes original works and has been developed, compiled, prepared, revised, selected, and arranged by us and others through the application of methods and standards of judgement developed and applied through the expenditure of substantial time, effort, and money and constitutes our valuable intellectual property. <br>
+You are not permitted to use these Marks without our prior written consent, wherever applicable, the consent of the specific third party that owns the Mark. TMT reserves all rights, titles, and interests in and to the Marks not expressly granted within these Terms, including but not limited to the right to enforce and protect the Marks to the fullest extent allowed in law. Nothing in this Agreement shall be construed as conferring any rights or licence to our Website and its associated trademarks or copyrighted material. <br>
+Except as expressly provided in these terms, no part or Services of the Website shall be copied, reproduced, adapted, modified, published, publicly displayed, encoded, decoded, translated, transmitted, or distributed in any way to any other computer, server, website or other storage/user medium for publication or distribution or for any commercial enterprise or otherwise for any retaining purposes, without Our express prior written consent. You also agree not to modify, rent, lease, loan, sell, distribute, transmit, broadcast, or create derivative works based on the Services, in whole or in part, by any means. <br>
+Our logos and trademarks are our exclusive property. The appearance, layout, colour scheme, and design of the Website are protected Trademarks. You do not receive any right or licence to use the foregoing unless explicitly outlined within these Terms. <br>
+You shall promptly notify us in writing of any known or suspected infringement of our intellectual property rights by any third party and shall cooperate with us fully in any legal action taken by us to protect our intellectual property rights. <br>
+The intellectual property rights obligations set forth in this section shall survive the termination or expiration of this Agreement. <br>
+You thereby agree to protect our proprietary rights at all times. You may not selectively download portions of the Website without retaining the copyright notices. You may download material from the Website only for your own personal use and for the Services enumerated herein and for not commercial purposes whatsoever. <br>
+You shall use the Website strictly in accordance with these Terms of Service, and shall not, directly or indirectly, (a) decompile, disassemble, reverse engineer, or attempt to derive the source code of, or in any manner decrypt, the Website; (b) make any modification, adaptation or improvement, enhancement, translation or derivative work from the Website; (c) violate any applicable laws, rules or regulations in connection with your access or use of the Website; (d) remove or obscure any proprietary notice (including any notices of copyright or trademark) forming a part of the Website; (e) use the Website for any commercial or revenue generation endeavours, or other purposes for which it is not designed or intended; (f) distribute or transmit the Website or other services; (g) use the Website for data mining, scraping, crawling, redirecting, or for any purpose not in accordance with these Terms of Service; (h) use the Website for creating a service or software that is directly or indirectly, competitive with the Website or any products or any services offered by or listed on the Website; or (i) derive any confidential information, processes, data or algorithms from the Website.</span>
+
+
+<h3>9. Communication</h3>
+<span><b>9.1. to 9.6.</b>By using this Website, you agree to receive communications from us, which may include, but are not limited to, emails, notifications, messages, and other forms of electronic communication. These communications may relate to your account, transactions, updates to our Terms and Conditions, marketing, promotional offers, and other information relevant to your use of the website.
+You consent to receive communications from us in electronic form. You agree that all agreements, notices, disclosures, and other communications that we provide to you electronically satisfy any legal requirement that such communications be in writing. You also acknowledge that these communications are an integral part of your interaction with the Website and its Services.
+You may manage your communication preferences, including opting out of certain types of communications, through the settings in your user account or by following the instructions provided in our communications. Please note that even if you opt out of marketing or promotional communications, We may still send you transactional or administrative messages related to your account or the services provided by the website.
+You are responsible for providing accurate and up-to-date contact information, including your email address, phone number, and any other necessary contact details. We shall not be liable for any communication issues or failures that arise due to incorrect or outdated contact information provided by you.
+While TMT takes reasonable measures to ensure the security of its communications, you acknowledge that electronic communications are not completely secure. TMT does not guarantee the security or confidentiality of any electronic communication, and you agree to assume the risks associated with such communications.
+We shall not be responsible or liable for any communications, interactions, or engagements that occur outside the official communication channels provided by the website. This includes, but is not limited to, any direct communications between users, or interactions facilitated by third-party platforms or services.</span>
+
+<h3>10. Community Connections</h3>
+<span><b>10.1 to 10.5</b>TMT provides an optional feature that allows users to connect with others who share similar interests or are attending the same or related events. This feature enables you to join communities where you can interact with individuals who may have similar preferences, opinions, or are attending the same event. However, it is expressly stated that TMT does not encourage, provoke, entice, or otherwise influence you to join these communities. The decision to join any such community is entirely voluntary and rests solely at your discretion.
+By opting to participate in these communities, you acknowledge and accept full responsibility for your decision, with the understanding that other participants in the community will have access to certain personal information that you may share, including but not limited to your name, phone number, event details, and potentially any other data you choose to disclose within that community. You further acknowledge that your participation in these communities is done with full awareness of the risks involved, including but not limited to the possibility that other members may use, store, or share your personal information in a manner inconsistent with your expectations.
+TMT does not and cannot control the behaviour or actions of participants within these communities and disclaims any liability for any consequences arising from such participation. You understand and agree that TMT is not responsible for monitoring, managing, or policing the interactions, communications, or exchanges that occur within these communities, and that TMT assumes no liability for any conduct or actions carried out within these communities or as a result of your participation in them.
+You are responsible for providing accurate and up-to-date contact information, including your email address, phone number, and any other necessary contact details. We shall not be liable for any communication issues or failures that arise due to incorrect or outdated contact information provided by you.Furthermore, you acknowledge and accept that TMT bears no responsibility for any actions taken by participants outside of the community, whether or not those actions are related to or arise from interactions within the community. This includes, but is not limited to, any misuse of personal information, inappropriate communications, or any other activities that may cause harm, discomfort, or damages of any kind. TMT’s role is strictly limited to providing a platform that facilitates connections between buyers and sellers, and the provision of the community feature does not imply any endorsement, support, or involvement in the conduct or content shared within these communities.
+You further agree that your participation in any community feature is at your sole risk and that you are fully responsible for managing your interactions and engagements therein. Should you have any concerns or issues arising from your participation, you acknowledge that TMT is not liable for addressing or resolving such concerns. TMT’s liability is strictly limited to the scope of providing a platform for buyers and sellers to engage in lawful transactions, and any involvement in the community feature is separate from this core function.</span>
+
+<h3>11.Disclaimer of warranties; Limitation of liability</h3>
+<span><b>11.1. to 11.12.</b>THE WEBSITE AND ALL INFORMATION, CONTENT, MATERIALS AND SERVICES INCLUDED ON OR OTHERWISE MADE AVAILABLE TO YOU THROUGH THE WEBSITE (COLLECTIVELY, THE “CONTENT”) ARE PROVIDED BY US ON AN “AS IS,” “AS AVAILABLE” BASIS, WITHOUT REPRESENTATIONS OR WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ALL IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, MERCHANTABLE QUALITY, FITNESS FOR A PARTICULAR PURPOSE, DURABILITY, TITLE, AND NON INFRINGEMENT, SATISFACTORY QUALITY, COMPATIBILITY, APPLICABILITY, USABILITY, APPROPRIATENESS, AS TO THE OPERATION OF THE WEBSITE, THE ACCURACY OR COMPLETENESS OF THE CONTENT AND THE ACCURACY OF THE INFORMATION. WE DO NOT GUARANTEE, REPRESENT OR WARRANT THAT YOUR USE OF OUR SERVICE WILL BE UNINTERRUPTED, TIMELY, SECURE OR ERROR-FREE.
+YOU AGREE THAT FROM TIME TO TIME WE MAY REMOVE THE SERVICE FOR INDEFINITE PERIODS OF TIME OR CANCEL THE SERVICE AT ANY TIME, WITHOUT NOTICE TO YOU.
+YOU EXPRESSLY AGREE THAT THE USE OF WEBSITE IS AT YOUR OWN DISCRETION AND SOLE RISK AND THAT YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE RESULTING FROM ANY TRANSACTION. NO ADVICE OR INFORMATION, WHETHER ORAL OR WRITTEN, OBTAINED BY YOU FROM US OR THROUGH OR FROM THE WEBSITE OR CONTENT SHALL CREATE ANY WARRANTY. YOU EXPRESSLY AGREE THAT YOUR USE OF, OR INABILITY TO USE OF THE SERVICE IS AT YOUR SOLE RISK.
+TMT SHALL NOT BE HELD LIABLE FOR ANY REVENUE LOSS, MISSED OPPORTUNITIES, OR OTHER FINANCIAL IMPACTS EXPERIENCED BY THE USER DUE TO INACCURACIES IN EVENT DETAILS, TICKET PRICES, WEBSITE TRAFFIC, OR IN-ABILITY TO PURCHASE UNDER ANY CIRCUMSTANCE, OR POLICIES, OR DUE TO ANY MISUSE OR OVERSIGHT OF THE SERVICE BY TMT OR THIRD-PARTIES, INCLUDING BUT NOT LIMITED TO PURCHASERS, OR AFFILIATED ENTITIES. IT IS THE USER’S DUTY TO MONITOR, VERIFY, AND MANAGE ALL EVENT-RELATED INFORMATION AND ENSURE THAT ANY USERS COMPLY WITH THE EVENT ORGANIZER'S AS WELL AS TMT’S POLICIES. TMT DISCLAIMS ALL RESPONSIBILITY FOR DAMAGES ARISING FROM ANY UNAUTHORIZED OR UNINTENDED USE OF THE PLATFORM OR FOR LOSSES ATTRIBUTABLE TO ERRORS OR NEGLIGENCE BY USER OR THIRD-PARTY ASSOCIATES.
+IN NO EVENT SHALL WE, OUR AFFILIATES, OR LICENSORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY OTHER DAMAGES OF ANY KIND, INCLUDING BUT NOT LIMITED TO LOSS OF USE, LOSS OF PROFITS, OR LOSS OF DATA, WHETHER IN AN ACTION IN CONTRACT, TORT (INCLUDING BUT NOT LIMITED TO NEGLIGENCE), EQUITY, OR OTHERWISE, ARISING OUT OF OR IN ANY WAY CONNECTED WITH THE USE OF OR INABILITY TO USE OUR SERVICE OR ANY RELATED PRODUCT, MATERIAL, OR CONTENT, EVEN IF YOU HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+TMT ACTS AS A PLATFORM PROVIDER AND DOES NOT CONTROL OR ENDORSE THE ACTIONS OF TICKET SELLERS/EVENT ORGANISERS, BUYERS, OR EVENT ORGANIZERS. TMT DISCLAIMS ALL LIABILITY FOR DISPUTES, MISCONDUCT, OR BREACHES BY THIRD PARTIES, INCLUDING BUT NOT LIMITED TO FRAUDULENT TICKETS, UNAUTHORIZED PURCHASES OR SALES, OR EVENT NON-PERFORMANCE
+WE SHALL NOT BE LIABLE FOR ANY INTERACTIONS, TRANSACTIONS, COMMUNICATIONS, OR ENGAGEMENTS CONDUCTED OUTSIDE THE SCOPE OF THIS WEBSITE. THIS INCLUDES, BUT IS NOT LIMITED TO, ANY AGREEMENTS OR ARRANGEMENTS MADE DIRECTLY BETWEEN USERS OR THIRD PARTIES THAT OCCUR OUTSIDE OF THE PLATFORM PROVIDED BY US.
+FURTHERMORE, WE SHALL NOT BE RESPONSIBLE OR LIABLE FOR ANY MISHAPS, ACCIDENTS, NEGLIGENCE, OR ANY OTHER ADVERSE OCCURRENCES THAT ARISE FROM INTERACTIONS OR TRANSACTIONS NOT FACILITATED BY THE WEBSITE. USERS ACKNOWLEDGE AND AGREE THAT THE TMT’S RESPONSIBILITY IS STRICTLY LIMITED TO THE SERVICES AND FUNCTIONALITIES PROVIDED WITHIN THE WEBSITE. ANY ACTIONS TAKEN OUTSIDE THE PLATFORM, INCLUDING IN-PERSON EXCHANGES, DIRECT COMMUNICATIONS, OR UNAUTHORISED THIRD-PARTY SERVICES, ARE BEYOND THE TMT’S CONTROL AND LIABILITY.
+FURTHER, IN THE EVENT THAT A USER ATTEMPTS TO EXCHANGE, TRANSFER, OR SELL TICKETS THAT ARE NOT ELIGIBLE FOR SUCH ACTIONS, OR CONDUCTS SUCH TRANSACTIONS OUTSIDE OF THE AUTHORISED MEANS PROVIDED BY THIS WEBSITE, THE SOLE RESPONSIBILITY AND LIABILITY FOR ANY CONSEQUENCES, INCLUDING BUT NOT LIMITED TO LEGAL ACTION, FINANCIAL LOSSES, OR PENALTIES, SHALL REST ENTIRELY WITH THE SELLING USER. THE LLP, INCLUDING ITS AFFILIATES, OFFICERS, DIRECTORS, AND EMPLOYEES (“TMT”), SHALL NOT BE HELD RESPONSIBLE FOR ANY SUCH UNAUTHORISED OR ILLEGAL TRANSACTIONS.
+FURTHER, WE SHALL HAVE NO RESPONSIBILITY FOR ANY DAMAGE TO YOUR MOBILE PHONE OR LOSS OF DATA THAT RESULTS FROM THE DOWNLOAD OF ANY CONTENT, MATERIALS, DOCUMENTS, OR INFORMATION.
+IN NO CASE SHALL WE, OUR AFFILIATES AND OUR RESPECTIVE DIRECTORS, OFFICERS, EMPLOYEES, AGENTS, CONTRACTORS, SUPPLIERS, SERVICE PROVIDERS OR LICENSORS BE LIABLE FOR ANY INJURY, LOSS, CLAIM, OR ANY DIRECT, INDIRECT, INCIDENTAL, PUNITIVE, SPECIAL, OR CONSEQUENTIAL DAMAGES OF ANY KIND, INCLUDING, WITHOUT LIMITATION LOST PROFITS, LOST REVENUE, LOST SAVINGS, LOSS OF DATA, REPLACEMENT COSTS, OR ANY SIMILAR DAMAGES, WHETHER BASED IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR OTHERWISE, ARISING FROM YOUR USE OF ANY OF THE SERVICE OR ANY PRODUCTS PROCURED USING THE SERVICE, OR FOR ANY OTHER CLAIM RELATED IN ANY WAY TO YOUR USE OF THE SERVICE OR ANY PRODUCT, INCLUDING, BUT NOT LIMITED TO, ANY ERRORS OR OMISSIONS IN ANY CONTENT, OR ANY LOSS OR DAMAGE OF ANY KIND INCURRED AS A RESULT OF THE USE OF THE SERVICE OR ANY CONTENT (OR PRODUCT) POSTED, TRANSMITTED, OR OTHERWISE MADE AVAILABLE VIA THE SERVICE, EVEN IF ADVISED OF THEIR POSSIBILITY.
+YOU HEREBY AGREE TO WAIVE, RELEASE, DISCHARGE, AND HOLD US HARMLESS INCLUDING OUR PARTNERS, AFFILIATES AND GROUP COMPANIES (AS APPLICABLE) AND EACH OF THEIR RESPECTIVE OFFICERS, DIRECTORS, EMPLOYEES AND AGENTS, FROM ANY AND ALL CLAIMS, LOSSES, DAMAGES, LIABILITIES, EXPENSES AND CAUSES OF ACTION ARISING OUT OF THE SERVICES AVAILABLE ON THE WEBSITE.</span>
+ <h3>12.Indemnification</h3>
+ <span><b>12.1.</b>You hereby agree to defend, indemnify, and hold harmless TMT from any losses, liabilities, claims, actions, suits, demands, including legal fees and associated costs, raised by any third party. These claims may arise directly from your use of the Services, your violation of any provisions within these Terms, or any falsification of information pertaining to your identity or employment history or status; you also agree to indemnify us against any losses or liabilities resulting from your breach, non-performance, non-compliance, or insufficient fulfilment of any terms, conditions, representations, obligations, or warranties as set forth in these Terms. This includes any actions, errors, misrepresentations, wilful misconduct, or negligence committed by you, your employees, subcontractors, or agents while carrying out your obligations under these Terms. Furthermore, you shall indemnify us against any claims arising from the infringement of intellectual property rights or invasion of privacy rights of third parties due to your utilisation of the Services.</span>
+
+ <h3>13.Termination</h3>
+ <span><b>13.1 to 13.5</b>These Terms of Service are effective unless and until terminated by either you or us. You may terminate these Terms of Service at any time by notifying us that you no longer wish to use our Service, or when you cease using the Website;
+We maintain a strict policy against breaches of the Terms and any misconduct directed towards us. Such violations of the Terms will not be tolerated and will result in immediate and severe disciplinary actions, in accordance with the relevant laws in force in India. These actions may include, but are not limited to, the termination of usage rights for the Website and/or the initiation of legal proceedings. You acknowledge that any form of misrepresentation, fraud, or unethical conduct will result in the immediate suspension or termination of your account and may subject you to legal action and damages;
+These Terms remain in effect while you use the services and, for Users, as long as your account(s) remains open. You may delete your account(s) at any time. We may suspend or terminate your account(s) or your access to parts of the Services, for any or no reason, without providing any notice to you. Subsequently you will remain liable for all amounts due (if any) up to and including the date of termination; and/or accordingly may deny you access to our Service (or any part thereof) and/or the Website. Furthermore, we will have no liability whatsoever to you for any termination of your account(s) or related deletion of your data;
+All provisions contained within these Terms shall remain in effect even after the termination or expiration of these Terms, except for those provisions specifically granting access to or use of the Services. To avoid any confusion, you acknowledge that these Terms are applicable to your utilisation of the Services at any time before the termination or expiration of these Terms;
+The obligations and liabilities of the parties incurred prior to the termination date shall survive the termination of this agreement for all purposes. The disclaimer of warranties and the governing law provisions shall survive any termination of these Terms of Service</span>
+
+<h3>14.Entire Agreement</h3>
+<span><b>14.1</b>These Terms of Service, together with the Privacy Policy, all referenced materials on the Website, and any additional policies or operating rules posted by us on the Website or related to the Service, constitute the entire agreement and understanding between you and us. They govern your use of the Service, superseding all prior or contemporaneous agreements, communications, and proposals, whether oral or written, between you and us (including any previous versions of the Terms of Service). Any ambiguities in the interpretation of these Terms of Service shall be resolved in a manner that reflects their fair and reasonable intent, without favouring any particular party.</span>
+
+<h3>15.Governing Law</h3>
+<span><b>15.1 to 15.2.</b>Governing Law: These Terms of Service, including any disclaimers, provisions, and limitations of liability, shall be governed by and construed in accordance with the laws of India, without regard to its conflicts of law principles. Furthermore, any dispute, controversy, or claim arising out of or relating to these Terms of Service, including disputes concerning their formation, validity, interpretation, performance, or termination, shall be resolved through binding arbitration. The seat of the arbitration shall be conducted in [Place of Arbitration], India and the venue of the arbitration shall be in [Place for arbitration], India comprising of a sole arbitrator appointed jointly by both parties in accordance with the Arbitration and Conciliation Act, 1996, and rules as amended from time to time.
+Jurisdiction: Except for matters subject to arbitration, the courts located in [Place of jurisdiction], India shall have exclusive jurisdiction over any dispute arising out of or related to these Terms of Service, including disputes concerning their formation, validity, interpretation, performance, or termination.</span>
+
+<h3>16.Miscellaneous</h3>
+<span><b>16.1. to 16.9.</b>You are prohibited from licensing, selling, transferring, or assigning any of your rights, obligations, or responsibilities under these Terms of Service without obtaining our prior written consent. Any attempt to do so without such consent will be null and void and without effect. We reserve the right, at our sole discretion, to freely assign and transfer any or all of our rights, obligations, or interests under these Terms of Service to any third party, without requiring any notice or consent from you. Such an assignment or transfer may be made for any reason, including but not limited to a merger, acquisition, corporate restructuring, or sale of assets;
+Except as expressly provided in a separate agreement between you and us, these Terms, along with any other agreements, documents, or policies incorporated herein by reference, constitute the entire agreement between you and us concerning your use of the services. These Terms supersede and replace all prior and contemporaneous proposals, negotiations, agreements, and understandings, whether written or oral, relating to the subject matter herein;
+You affirm that no person has made any promise, representation, or warranty, whether express or implied, that is not explicitly stated in these Terms, to induce you to enter into this agreement. You acknowledge and agree that you have not relied on any such statements in entering into this agreement;
+If any provision of these Terms is determined to be unenforceable or invalid, that provision will be limited or eliminated to the minimum extent necessary so that the remaining provisions of these Terms remain in full force and effect. The unenforceable or invalid provision will be reformed to reflect the original intent of the Parties as closely as possible, consistent with applicable law, to ensure that the Terms remain enforceable;
+Our failure to enforce any provision of this Agreement shall not be construed as a waiver of such provision or our right to enforce it in the future, whether by action, inaction, or otherwise;
+We shall not be liable for any delay or failure to fulfil our obligations under this Agreement if such delay or failure is caused by circumstances beyond our reasonable control, including but not limited to Acts of God (such as natural disasters, fires, floods, earthquakes), pandemics, acts of terrorism, war, civil unrest, governmental actions (including changes in laws and regulations affecting e-commerce operations), power failures, strikes, labour disputes, supplier failures, or any other unforeseeable and unavoidable events pertaining to the operation of an e-commerce website;
+You acknowledge that a breach of this Agreement may result in irreparable harm to us. In such cases, we shall be entitled to injunctive relief or equitable remedies, in addition to other remedies and damages available;
+You shall not assign, transfer, or sublicense the Terms or any rights or obligations hereunder without our prior written consent. However, we retain the right to assign or transfer these Terms without restriction. Any attempted assignment by you without our consent shall be null and void, constituting a material breach of these Terms;
+The section headings in these Terms are included for convenience only and do not affect the interpretation or legal significance of the provisions contained herein. In these Terms, the term "including" shall be interpreted as "including, without limitation."</span>
+
+<h3>17.Grievance redressal mechanism</h3>
+<span>Grievance Redressal: As per the Information Technology Act 2000 and Digital Personal Data Protection Act 2023 and related rules, the details of the Grievance Officer are provided below:
+Name: Yukentharan S
+Email: yukentharan.s@takemytickets.co.in</span>
+<span><b>17.1. to 17.2.</b>For registering your complaint, please write to the Grievance Officer at the above-mentioned email address regarding any violation of these Terms of Service or the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021.
+For the complaint compose a written or electronically signed email elaborating on the nature of your grievance. Ensure that your description is clear, specific, and includes all pertinent details such as dates, cause of action, grievance, and attach the relevant documentation if available. In furtherance, be attentive to include your complete contact information, including your valid postal address, telephone number, and email address. To the extent allowed by law, the English language version of these Terms is binding, and any translations are provided for convenience only.
+This document constitutes an electronic record as defined under the Information Technology Act, 2000 and the applicable rules thereunder. It is generated by a computer system and does not require physical or digital signatures.
+In compliance with Rule 4(1) of the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, this document is published to provide the rules and regulations, privacy policy, and terms of use governing access to and use of this website.</span>
+</div>
+
+  <!-- footer section -->
+ <footer class="site-footer">
+  <div class="footer-top">
+
+    <!-- LEFT BRAND -->
+    <div class="footer-brand">
+      <img src="https://takemytickets.co.in/assets/images/logo-secondary.svg" alt="">
+      <p class="muted">SUPPORTED BY</p>
+
+      <div class="support-logos">
+        <img src="https://takemytickets.co.in/assets/images/zoho.svg" alt="">
+        <img src="https://takemytickets.co.in/assets/images/mfs.png" alt="">
+        <img src="https://takemytickets.co.in/assets/images/startupindia.png" alt="">
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h4>QUICK LINKS</h4>
+      <span class="resaleBtn">Browse event</span>
+      <span class="resaleBtn">Re-sell Tickets</span>
+      <a href="re-sale.html" target="_blank">List your event</a>
+      <span class="resaleBtn">Request an Event</span>
+      <span class="resaleBtn">Scanner App</span>
+    </div>
+
+    <!-- ORGANIZE -->
+    <div class="footer-col">
+      <h4>ORGANIZE EVENTS</h4>
+      <a href="re-sale.html" target="_blank">College Fests & Culturals</a>
+      <a href="re-sale.html" target="_blank">Department Symposiums</a>
+      <a href="re-sale.html" target="_blank">Alumni Meetups</a>
+      <a href="re-sale.html" target="_blank">Local Workshops</a>
+      <a href="re-sale.html" target="_blank">Community Gatherings</a>
+      <a href="re-sale.html" target="_blank">Entertainment Live Events</a>
+      <a href="re-sale.html" target="_blank">Concerts & Stand-Up Shows</a>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h4>COMPANY</h4>
+      <a href="adver.html" target="_blank">Advertise with Us</a>
+      <a href="adver.html">For Investors</a>
+      <a href="t&c.html" target="_blank">Terms and Conditions</a>
+      <a href="pp.html" target="_blank">Privacy Policy</a>
+      <a href="refund.html" target="_blank">Refund Policy</a>
+      <a href="adver.html">Contact us</a>
+      <span class="resaleBtn">Book a Call</span>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-col">
+      <h4>FOLLOW US</h4>
+      <a href="https://www.linkedin.com/company/take-my-tickets/"><i class="bi bi-linkedin"></i> LinkedIn</a>
+      <a href="https://x.com/takemy_tickets"><i class="bi bi-twitter"></i> Twitter</a>
+      <a href="https://www.instagram.com/takemytickets.co.in/"><i class="bi bi-instagram"></i> Instagram</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Take My Tickets. All rights reserved.
+  </div>
+</footer>
+<!-- OVERLAY -->
+<div id="overlay"></div>
+
+<!-- MODAL -->
+<div id="modal">
+  <button id="closeModal">✕</button>
+  <h3>Login or Sign up</h3>
+  <button class="login-btn">Sign in with Google</button>
+  <p>or</p>
+  <button class="login-btn">Continue with email</button>
+</div>
+
+<script>
+const resaleBtns = document.getElementsByClassName("resaleBtn");
+const modal = document.getElementById("modal");
+const overlay = document.getElementById("overlay");
+const closeModal = document.getElementById("closeModal");
+
+for (let btn of resaleBtns) {
+  btn.addEventListener("click", () => {
+    modal.style.display = "block";
+    overlay.style.display = "block";
+  });
+}
+
+closeModal.addEventListener("click", () => {
+  modal.style.display = "none";
+  overlay.style.display = "none";
+});
+
+overlay.addEventListener("click", () => {
+  modal.style.display = "none";
+  overlay.style.display = "none";
+});
+</script>
+</body>
+</html>

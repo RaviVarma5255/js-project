@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="https://takemytickets.co.in/assets/images/logo-primary.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<style>
+.sec1{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.section2{
+  display: flex;
+  gap: 30px;
+}
+.section2 button{
+  border-radius: 10px;
+  width:150px;
+  color:darkred;
+  font-family:serif;
+  border:none;
+  font-weight: 900;
+  font-size: 15px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+#location{
+  border-radius: 10px;
+  padding: 5px 14px;
+  margin-left: 70px;
+}
+/* nav bar eneded */
+
+/* section1 starting */
+.box{
+  position: relative;
+  padding: 120px 150px;
+  background: #fde6eb;
+  margin-top: 100px;
+}
+
+.badge{
+  background: white;
+  border-radius: 30px;
+  padding: 10px 20px;
+  border: none;
+  font-weight: 500;
+}
+
+.box h2{
+  font-size: 64px;
+  line-height: 1.2;
+  font-family: sans-serif;
+}
+
+.ticket-badge{
+  display: inline-flex;
+  background: #ff2b5f;
+  border-radius: 50%;
+  padding: 12px;
+  vertical-align: middle;
+}
+
+.ticket-badge img{
+  width: 30px;
+}
+
+.actions{
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.primary{
+  background: #ff2b5f;
+  color: white;
+  border-radius: 30px;
+  padding: 14px 30px;
+  border: none;
+}
+
+.secondary{
+  background: white;
+  border-radius: 30px;
+  padding: 14px 30px;
+  border: 1px solid #ccc;
+}
+
+.img2{
+  position: absolute;
+  right: 100px;
+  top: 160px;
+  width: 140px;
+}
+.box button{
+    cursor: pointer;
+}
+/* section 1 ending */
+
+/* marquee*/
+marquee{
+    color: #ff2b5f;
+    font-size: xx-large;
+    border: 1px solid black;
+    padding: 40px 20px;
+    border-radius: 30px;
+    background-color: #fde6eb;
+    margin: auto 200px;
+}
+/* maq end  */
+
+
+/* range */
+body{
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+.range-block{
+  margin: 30px 0;
+}
+
+label{
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+input[type="range"]{
+  width: 100%;
+  accent-color: #ff2b5f;
+}
+
+.cards{
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+  margin-left: 280px;
+}
+
+.card{
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #eee;
+  width: 250px;
+}
+
+.green h2{ color: green; }
+.red h2{ color: red; }
+
+/*  */
+
+/* section 2 start */
+.section2-1{
+  margin-top: 50px;
+  border: 1px solid black;
+  padding: 20px 40px;
+  border: none;
+  background-color: #fde6eb;
+}
+.section2-1>h2,#p{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  /* font-size: 30px; */
+}
+#main1{
+  display: flex;
+  padding: 20px;
+}
+#main1 .inside1{
+  border: 1px solid black;
+  margin-left: 150px;
+  padding: 50px 50px;
+  color:tomato;
+  border: hidden;
+  background-color: whitesmoke;
+  border-radius: 20px;
+  /* position: relative; */
+}
+#main1 .inside1 button{
+  position: relative;
+  top: 30px;
+  left: -40px;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  background-color: #ff2b5f;
+  font-size: larger;
+}
+#main ,.inside1 i{
+  position: relative;
+  top: -20px;
+  font-size: xx-large;
+  left: -10px;
+}
+#main ,.inside1 h3{
+  position: relative;
+  top: 20px;
+  left: -10px;
+
+}
+
+#main1 #ins{
+  /* padding: 0px; */
+  width: 140px;
+}
+/* section2 ended */
+
+/* section3 started */
+.features img{
+  width: 100px;
+}
+.features{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card{
+  border-radius: 16px;
+  padding: 25px;
+  font-family: sans-serif;
+}
+
+/* Big cards (2 columns) */
+.big{
+  grid-column: span 2;
+  height: 220px;
+}
+
+/* Small cards */
+.small{
+  height: 180px;
+}
+
+/* Colors */
+.pink{ background:#fff1f3; border:1px solid #ff4d6d; }
+.red{ background:#ff1f4d; color:white; }
+.white{ background:#fff; border:1px solid #ddd; }
+.yellow{ background:#fff3cd; border:1px solid #ffcc00; }
+.green{ background:#e8f5e1; }
+.orange{ background:#fde6d0; }
+
+/*  */
+
+/* section4 starting */
+.section4 #img1{
+  width: 120px;
+  position: absolute;
+  float: right;
+
+}
+.section4 #img1{
+  position: relative;
+  right: 350px;
+  top: -140px;
+}
+
+.section4 h2{
+  font-size: 50px;
+  font-family: cursive;
+  font-weight: bolder;
+  margin-left: 450px;
+  padding-top: 50px;
+}
+
+
+.section4-1 img{
+  width: 250px;
+  border-radius: 20px;
+}
+
+.section4-1{
+  display: flex;
+  gap: 50px;
+  margin: 10px 0px 0px 350px;
+}
+
+.section4-1 div{
+  border: 1px solid black;padding: 20px;
+  border-radius: 20px;
+  background-color: whitesmoke;
+  border: none;
+}
+
+body button{
+  cursor: pointer;
+}
+
+
+/* footer */
+
+.site-footer{
+  background: #0b0b0b;
+  color: white;
+  padding: 80px 60px 30px;
+  font-family: system-ui, sans-serif;
+  margin-top: 50px;
+}
+
+.footer-top{
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, 1fr);
+  gap: 60px;
+}
+
+.footer-brand img{
+  width: 100px;
+}
+
+.support-logos{
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.support-logos img{
+  width: 100px;
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.footer-col{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-col h4{
+  color: #9ca3af;
+  font-size: 14px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.footer-col a{
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+.muted{
+  color: #9ca3af;
+  margin-top: 20px;
+}
+
+.footer-bottom{
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid #222;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 15px;
+}
+.footer-col a,
+.footer-col span,
+.support-logos img {
+  cursor: pointer;
+  text-decoration: none;
+}
+#overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 2000;
+}
+
+#modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  z-index: 2001;
+}
+
+#closeModal {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 10px;
+  border-radius: 20px;
+  border: none;
+  background-color: lightskyblue;
+  color: black;
+  font-size: large;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+</style>
+<body>
+    <main>
+    <section class="sec1">
+      <nav class="nav"> 
+          <img src="https://takemytickets.co.in/assets/images/logo-primary.svg" alt="">
+          <select name="" id="location">
+            <option value="hyd">Hyderabad</option>
+            <option value="Kakinada">Kakinada</option>
+            <option value="Mandapeta">Mandapeta</option>
+            <option value="Yanam">Yanam</option>
+            <option value="Amalapuram">Amalapuram</option>
+          </select>
+        </nav>
+        <div class="section2">
+          <button class="resaleBtn">Re-sale ticket</button>
+         <button style="background-color: lightsalmon;"><a href="re-sale.html"   style="text-decoration: none;"   target="_self">List your events</a></button>
+          <button class="resaleBtn">Login/Singup</button>
+        </div>
+    </section>
+  </main>
+
+ <div class="box">
+  <button class="badge">Lowest fees in the market!</button>
+
+  <h2>
+    Affordable Event <br>
+    Ticketing
+    <span class="ticket-badge">
+      <img src="https://takemytickets.co.in/assets/images/ticket.png">
+    </span>
+    Platform <br>
+    tailored to your needs.
+  </h2>
+
+  <div class="actions">
+    <button class="primary">List your event</button>
+    <button class="secondary">Book a Call</button>
+  </div>
+
+  <img src="https://takemytickets.co.in/assets/images/fees.png" class="img2">
+</div> <br> 
+<!-- marquee tag -->
+<marquee scrollamount="15" direction="right"> <i class="bi bi-stars"></i> 100% Transparent Pricing &nbsp; <i class="bi bi-stars"></i> NO Hidden Cost &nbsp; <i class="bi bi-stars"></i> 75% More Savings</marquee>
+<br> 
+<!-- marquee ended-->
+
+<h1>
+  <span style="color:#ff2b5f">Save more</span> on event fees with us!
+</h1>
+
+<div class="range-block">
+  <label>Avg. Entry Fee <span id="feeVal">₹1000</span></label>
+  <input type="range" min="100" max="5000" step="100" value="1000" id="fee">
+</div>
+
+<div class="range-block">
+  <label>Attendees Per Event <span id="attVal">540</span></label>
+  <input type="range" min="50" max="2000" step="10" value="540" id="att">
+</div>
+
+<div class="cards">
+  <div class="card green">
+    <h3>TakeMyTickets</h3>
+    <p>You earn</p>
+    <h2 id="tmt">₹5,34,600</h2>
+  </div>
+
+  <div class="card red" style="background-color: lightblue; color: #0b0b0b;">
+    <h3>BookMyShow</h3>
+    <p>You earn</p>
+    <h2 id="bms">₹4,86,000</h2>
+  </div>
+
+  <div class="card red" style="background-color: lightgray; color: #0b0b0b;">
+    <h3>Paytm Insider</h3>
+    <p>You earn</p>
+    <h2 id="paytm">₹4,75,200</h2>
+  </div>
+</div>
+
+
+
+<!-- section 2 start -->
+<div class="section2-1">
+  <h2 style="font-size: 30px;">Lsit your event in </h2>
+  <span style="color: #ff2b5f; display: flex; align-items: center; justify-content: center; font-size: 30px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;" >3 simple steps</span>
+  <p id="p">Ticketing that doesn’t suck – Seriously</p> <br> <br>
+  <main id="main1">
+  <div class="inside1">
+    <i class="bi bi-calendar-date"></i>
+    <button>1</button> <br>
+    <h3>Add basic details</h3>
+    <h3>about your event</h3>
+  </div>
+
+  <div class="inside1" id="ins">
+    <i class="bi bi-ticket"></i>
+    <button>2</button>
+    <h3>Add Ticket</h3>
+    <h3>categories</h3>
+  </div>
+
+  <div class="inside1">
+    <i class="bi bi-person-workspace"></i>
+    <button>3</button>
+    <h3>Book Details and</h3>
+    <h3>publish</h3>
+  </div>
+ </main> 
+</div> <br> <br>
+<!-- section 2 end -->
+<!-- section 3 start -->
+<div>
+  <h3 style="color: wheat; font-size: large; background-color: #ff2b5f; padding: 10px; align-items: center; justify-content: center; display: flex;">
+    We understand your needs better than everyone else
+  </h3> <br> <br>
+  <!--  -->
+  <div class="features">
+  <div class="card big pink">
+    <h3>Fastest event payout</h3>
+    <p>Stay ahead of the game with fresh tips every week.</p>
+    <img src="https://takemytickets.co.in/assets/images/mailcheck.png" alt="">
+  </div>
+
+  <div class="card big red">
+    <h3>Ticket scanning made easy</h3>
+    <img src="https://takemytickets.co.in/assets/images/framer1.png" alt="">
+  </div>
+
+  <div class="card white">
+    <h3>Event Reports</h3>
+    <img src="https://takemytickets.co.in/assets/images/framer3.png" alt="">
+  </div>
+
+  <div class="card yellow">
+    <h3>Real-time Detailed Analytics</h3>
+    <img src="https://takemytickets.co.in/assets/images/framer2.png" alt="">
+  </div>
+
+  <div class="card green small">
+    <h1>75%</h1>
+    <p>more savings in fees</p>
+  </div>
+
+  <div class="card white small">
+    <p>Multiple export options<br>24×7 Support</p>
+  </div>
+
+  <div class="card orange small">
+    <h1>7x</h1>
+    <p>Faster event launch</p>
+  </div>
+</div>
+</div> <br> <br>
+
+<center><button style="border-radius: 10px; border: none; background-color: #ff4d6d; font-size: large; padding: 10px ;">List your events</button></center>
+<br> <br>
+
+
+<!-- section 4 -->
+<div class="section4">
+  <h2>Create and manage <br>
+    <span style="color: yellow;">Communities</span> effortlessly
+  </h2>
+  <img src="https://takemytickets.co.in/assets/images/mng.jpg" alt="" id="img1">
+</div>
+
+<div class="section4-1">
+  <div>
+    <img src="https://takemytickets.co.in/assets/images/cmt1.png" alt="">
+    <h4>Manage your attendees in one <br> place</h4>
+  </div>
+  <div>
+    <img src="https://takemytickets.co.in/assets/images/cmt2.png" alt="">
+    <h4>Share announcements & <br> updates directly</h4>
+  </div>
+  <div>
+    <img src="https://takemytickets.co.in/assets/images/cmt3.png" alt="">
+    <h4>Keep your audience engaged</h4>
+  </div>
+</div>
+<center><button style="padding: 10px; margin-top: 30px; border-radius: 20px; border: none; background-color: #ff2b5f; color: salmon; font-size: x-large; font-family: fantasy; cursor: pointer;">List your event</button></center>
+
+
+  <!-- footer section -->
+ <footer class="site-footer">
+  <div class="footer-top">
+
+    <!-- LEFT BRAND -->
+    <div class="footer-brand">
+      <img src="https://takemytickets.co.in/assets/images/logo-secondary.svg" alt="">
+      <p class="muted">SUPPORTED BY</p>
+
+      <div class="support-logos">
+        <img src="https://takemytickets.co.in/assets/images/zoho.svg" alt="">
+        <img src="https://takemytickets.co.in/assets/images/mfs.png" alt="">
+        <img src="https://takemytickets.co.in/assets/images/startupindia.png" alt="">
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+     <div class="footer-col">
+      <h4>QUICK LINKS</h4>
+      <span class="resaleBtn">Browse event</span>
+      <span class="resaleBtn">Re-sell Tickets</span>
+      <a href="re-sale.html" target="_blank">List your event</a>
+      <span class="resaleBtn">Request an Event</span>
+      <span class="resaleBtn">Scanner App</span>
+    </div>
+
+    <!-- ORGANIZE -->
+    <div class="footer-col">
+      <h4>ORGANIZE EVENTS</h4>
+       <a href="re-sale.html" target="_blank">College Fests & Culturals</a>
+      <a href="re-sale.html" target="_blank">Department Symposiums</a>
+      <a href="re-sale.html" target="_blank">Alumni Meetups</a>
+      <a href="re-sale.html" target="_blank">Local Workshops</a>
+      <a href="re-sale.html" target="_blank">Community Gatherings</a>
+      <a href="re-sale.html" target="_blank">Entertainment Live Events</a>
+      <a href="re-sale.html" target="_blank">Concerts & Stand-Up Shows</a>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h4>COMPANY</h4>
+      <a href="adver.html" target="_blank">Advertise with Us</a>
+      <a href="adver.html">For Investors</a>
+      <a href="t&c.html" target="_blank">Terms and Conditions</a>
+      <a href="pp.html" target="_blank">Privacy Policy</a>
+      <a href="refund.html" target="_blank">Refund Policy</a>
+      <a href="adver.html">Contact us</a>
+      <span class="resaleBtn">Book a Call</span>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-col">
+      <h4>FOLLOW US</h4>
+      <a href="https://www.linkedin.com/company/take-my-tickets/"><i class="bi bi-linkedin"></i> LinkedIn</a>
+      <a href="https://x.com/takemy_tickets"><i class="bi bi-twitter"></i> Twitter</a>
+      <a href="https://www.instagram.com/takemytickets.co.in/"><i class="bi bi-instagram"></i> Instagram</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Take My Tickets. All rights reserved.
+  </div>
+</footer>
+<div id="overlay"></div>
+
+<!-- MODAL -->
+<div id="modal">
+  <button id="closeModal">✕</button>
+  <h3>Login or Sign up</h3>
+  <button class="login-btn">Sign in with Google</button>
+  <p>or</p>
+  <button class="login-btn">Continue with email</button>
+</div>
+
+<script>
+    const fee = document.getElementById("fee");
+    const att = document.getElementById("att");
+
+    const feeVal = document.getElementById("feeVal");
+    const attVal = document.getElementById("attVal");
+
+    const tmt = document.getElementById("tmt");
+    const bms = document.getElementById("bms");
+    const paytm = document.getElementById("paytm");
+
+function updateValues(){
+  const f = Number(fee.value);
+  const a = Number(att.value);
+
+  feeVal.innerText = "₹" + f;
+  attVal.innerText = a;
+
+  const revenue = f * a;
+
+  tmt.innerText   = "₹" + (revenue * 0.90).toLocaleString();
+  bms.innerText   = "₹" + (revenue * 0.90).toLocaleString();
+  paytm.innerText = "₹" + (revenue * 0.90).toLocaleString();
+}
+
+fee.oninput = updateValues;
+att.oninput = updateValues;
+
+updateValues();
+
+
+document.title = "TakeMyTickets";
+
+const resaleBtns = document.getElementsByClassName("resaleBtn");
+const modal = document.getElementById("modal");
+const overlay = document.getElementById("overlay");
+const closeModal = document.getElementById("closeModal");
+
+for (let btn of resaleBtns) {
+  btn.addEventListener("click", () => {
+    modal.style.display = "block";
+    overlay.style.display = "block";
+  });
+}
+
+closeModal.addEventListener("click", () => {
+  modal.style.display = "none";
+  overlay.style.display = "none";
+});
+
+overlay.addEventListener("click", () => {
+  modal.style.display = "none";
+  overlay.style.display = "none";
+});
+</script>
+</body>
+</html>
